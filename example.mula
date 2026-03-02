@@ -1,0 +1,7 @@
+//example.mula
+import system.io;
+
+int main() {
+    print("Hello");
+    print(2 + 3 * 4);
+}
